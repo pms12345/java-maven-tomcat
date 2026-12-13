@@ -2,6 +2,11 @@ pipeline {
 
     agent any
 
+
+    tools {
+        maven 'MavenFromTools'
+    }
+
     stages {
 
         stage('Clean') {
